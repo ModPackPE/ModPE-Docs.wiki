@@ -12,13 +12,13 @@ function Level.destroyBlock(x, y, z, shouldDrop);
 ```
 function Level.dropItem(x, y, z, range, id, count, damage);
 ```
-* Drops an item onto the floor.
+* Drops an item onto the floor. You can set a range in which it randomly appears (0 for spawning at the exact coordinates)
 
 ###explode
 ```
 function Level.explode(x, y, z, radius);
 ```
-* No information available
+* Triggers a TNT explosion at the given coordinates. The standart radius is 5.
 
 ###getAddress
 ```
@@ -84,109 +84,109 @@ function Level.getGameMode();
 ```
 function Level.getSignText(x, y, z, line);
 ```
-* No information available
+* Changes the Text of a sign
 
 ###getTile
 ```
 function Level.getTile(x, y, z);
 ```
-* No information available
+* Returns the id of the block at the given coordinates.
 
 ###getTime
 ```
 function Level.getTime();
 ```
-* No information available
+* Returns the current daytime as a number. 
 
 ###getWorldDir
 ```
 function Level.getWorldDir();
 ```
-* No information available
+* Returns the folder-path the current world is saved in. 
 
 ###getWorldName
 ```
 function Level.getWorldName();
 ```
-* No information available
+* Returns the name of the current world as a string. 
 
 ###playSound
 ```
 function Level.playSound(x, y, z, sound, volume, pitch);
 ```
-* No information available
+* Plays a sound from the game like an item breaking or an animal. 
 
 ###playSoundEnt
 ```
 function Level.playSoundEnt(entity, sound, volume, pitch);
 ```
-* No information available
+* Plays a sound at the position of an entity and adjusts the volume as the player moves closer or further away from the entity. 
 
 ###setChestSlot
 ```
 function Level.setChestSlot(x, y, z, slot, id, damage, count);
 ```
-* No information available
+* Changes the content of a chest in the given slot. Remember to start counting at 0. 
 
 ###setFurnaceSlot
 ```
 function Level.setFurnaceSlot(x, y, z, slot, id, damage, count);
 ```
-* No information available
+* It's like setChestSlot but with furnaces
 
 ###setGameMode
 ```
 function Level.function(gamemode);
 ```
-* No information available
+* Changes the players gamemode (0 for survival and 1 for creative).
 
 ###setNightMode
 ```
 function Level.setNightMode(isNight);
 ```
-* No information available
+* Sets the daytime to night (1 for night and 0 for day);
 
 ###setSignText
 ```
 function Level.setSignText(x, y, z, line, text);
 ```
-* No information available
+* Changes the text of a sign. please use the lines parameter instead of \\n.
 
 ###setSpawn
 ```
 function Level.setSpawn(x, y, z);
 ```
-* No information available
+* Sets the respawn position of the player just like a bed.
 
 ###setTile
 ```
 function Level.setTile(x, y, z, id, damage);
 ```
-* No information available
+* Places a block at the given coordinates with a specified id and data index
 
 ###setTime
 ```
 function Level.setTime(time);
 ```
-* No information available
+* Sets the daytime. 
 
 ###spawnChicken
 ```
 function Level.spawnChicken(x, y, z, skin);
 ```
-* No information available
+* Spawns a chicken. The skin parameter is optional. 
 
 ###spawnCow
 ```
 function Level.spawnCow(x, y, z, skin);
 ```
-* No information available
+* Spawns a cow. The skin parameter is optional. 
 
 ###spawnMob
 ```
 function Level.spawnMob(x, y, z, typeId, skin);
 ```
-* No information available
+* Spawns a mob (basically everything that's not solid blocks, including projectiles and burning tnt). 
 
 ***
 

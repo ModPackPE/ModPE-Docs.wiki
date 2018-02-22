@@ -48,7 +48,7 @@ function Block.setRenderLayer(blockId, renderLayer);
 ```
 function Block.setShape(blockId, v1, v2, v3, v4, v5, v6);
 ```
-* No information available
+- Sets the Shape of a block
 
 ***
 

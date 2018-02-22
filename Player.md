@@ -18,91 +18,100 @@ function Player.addItemInventory(id, count, damage);
 ```
 function Player.clearInventorySlot(slot);
 ```
-* No information available
+* Empties the given slot. 
 
 ###getArmorSlot
 ```
 function Player.getArmorSlot(slot);
 ```
-* No information available
+* Returns the id of the piece of Armor the player is wearing in the given slot. Parameters can be: 
+  - ArmorType.helmet
+  - ArmorType.chestplate
+  - ArmorType.leggings
+  - ArmorType.boots
 
 ###getArmorSlotDamage
 ```
 function Player.getArmorSlotDamage(slot);
 ```
-* No information available
+
+* Returns the damage of the piece of Armor the player is wearing in the given slot. Parameters can be: 
+  - ArmorType.helmet
+  - ArmorType.chestplate
+  - ArmorType.leggings
+  - ArmorType.boots
 
 ###getCarriedItem
 ```
 function Player.getCarriedItem();
 ```
-* No information available
+* Returns the id of the Item the player is holding in his hand. 
 
 ###getCarriedItemCount
 ```
 function Player.getCarriedItemCount();
 ```
-* No information available
+* Returns the ammount of items the player is holding in his hand.
 
 ###getCarriedItemData
 ```
 function Player.getCarriedItemData();
 ```
-* No information available
+* Returns the damage of the item the player is currently holding. For example the damage of a tool or the content of a bucket. 
 
 ###getEntity
 ```
 function Player.getEntity();
 ```
-* No information available
+* Returns the entity id of the player. Can be used to target functions like Entity.setVelY() at the player. 
 
 ###getInventorySlot
 ```
 function Player.getInventorySlot(slot);
 ```
-* No information available
+* Returns the id of the item in the given slot. (remember to start counting from 0)
 
 ###getInventorySlotCount
 ```
 function Player.getInventorySlotCount(slot);
 ```
-* No information available
+* Returns the count of the items in the given slot. (remember to start counting from 0)
 
 ###getInventorySlotData
 ```
 function Player.getInventorySlotData(slot);
 ```
-* No information available
+* Returns the damage of the item in the given slot. For example the damage of a tool or the content of a bucket. (remember to start counting from 0)
 
 ###getName
 ```
 function Player.getName(playerName);
 ```
-* No information available
+* Returns the username of the player. 
 
 ###getSelectedSlotId
 ```
 function Player.getSelectedSlotId();
 ```
-* No information available
+* Returns the id of the currently active slot. (The place the item the player is holding in his hand is)
 
 ###getX
 ```
 function Player.getX();
 ```
-* No information available
+* Returns the x coordinate of the player as a float. Use Math.floor(Player.getX()) if you want to set a block there. 
 
 ###getY
 ```
 function Player.getY();
 ```
-* No information available
+* Returns the y coordinate of the player as a float. Use Math.floor(Player.getY()) if you want to set a block there. 
 
 ###getZ
 ```
 function Player.getZ();
 ```
-* No information available
+* Returns the z coordinate of the player as a float. Use Math.floor(Player.getZ()) if you want to set a block there. 
 
 ###isPlayer
 ```
@@ -120,7 +129,7 @@ function Player.setArmorSlot(slot, id, damage);
 ```
 function Player.setHealth(health);
 ```
-* No information available
+* Changes the health of the player. 0 for death and 20 for full health. 
 
 ***
 
