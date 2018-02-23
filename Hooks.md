@@ -58,6 +58,17 @@ function entityRemovedHook(entity) { }
 * Called when an entity is removed from the world.
 * (Entity) `entity`: The entity.
 
+###eatHook
+```
+function eatHook(foodpoints, saturationratio) { }
+```
+
+###levelEventHook(player, eventType, x, y, z, data)
+```
+function levelEventHook(player, eventType, x, y, z, data) { }
+```
+* Called when a door gets opened or closed. (data: 0 = closing, 1 = opening, 2 = open)
+
 ###leaveGame
 ```
 function leaveGame() { }
