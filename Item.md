@@ -1,4 +1,4 @@
-###addShapedRecipe
+### addShapedRecipe
 ```
 function Item.addShapedRecipe(id, count, damage, [topSquare, middleSquare, bottomSquare], [letter, itemId, itemDamage,...])
 ```
@@ -25,7 +25,7 @@ You would have to use this pattern:
 ["x", 2, 0, "z", 1, 0, /* ID OF SOMETHING, COUNT OF SOMETHING, DAMAGE OF SOMETHING */]
 ``` 
 
-###addCraftRecipe
+### addCraftRecipe
 ```
 function Item.addCraftRecipe(id, count, damage, ingredients);
 ```
@@ -53,7 +53,7 @@ But if you wanted the recipe to consist of one stone, one iron shove, you would 
 [1 /* id (stone) */, 1 /* how much we want */, 0 /* stone has no damage */, 256 /* id of the item (shovel) */, 1 /* how much of id we need */, 0 /* damage */]
 ```
 
-###addFurnaceRecipe
+### addFurnaceRecipe
 ```
 function Item.addFurnaceRecipe(inputId, outputId, outputDamage);
 ```
@@ -62,19 +62,19 @@ function Item.addFurnaceRecipe(inputId, outputId, outputDamage);
 - `outputId`: What we get
 - `outputDamage`: What we get's damage.
 
-###getName
+### getName
 ```
 function Item.getName(id, damage, raw);
 ```
 * No information available
 
-###setCategory
+### setCategory
 ```
 function Item.setCategory(id, category, whatever);
 ```
 * No information available
 
-###setMaxDamage
+### setMaxDamage
 ```
 function Item.setMaxDamage(id, maxDamage);
 ```
@@ -82,7 +82,7 @@ function Item.setMaxDamage(id, maxDamage);
 
 ***
 
-###setEnchantType
+### setEnchantType
 ```
 function Item.setEnchantType(id, type, value)
 ```

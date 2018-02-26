@@ -7,37 +7,37 @@
 
 
 
-######Here is a list of all the ModPE Scripts functions available on BlockLauncher 
+###### Here is a list of all the ModPE Scripts functions available on BlockLauncher 
 
 ######Hook functions are to be defined by the script, Get functions are used in a script and they return a datum, and others are run in the script.
 ***
-#Contents
-###[Hook Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#hook-functions-1)
+# Contents
+### [Hook Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#hook-functions-1)
 
-###[Text Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#text-functions-1)
+### [Text Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#text-functions-1)
 
-###[GET Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#get-functions-1)
+### [GET Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#get-functions-1)
 
-###[SET Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#set-functions-1)
+### [SET Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#set-functions-1)
 
-###[Spawn Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#spawn-functions-1)
+### [Spawn Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#spawn-functions-1)
 
-###[Miscellaneous Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#miscellaneous-functions-1)
+### [Miscellaneous Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#miscellaneous-functions-1)
 
-###[BlockLauncher-only functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#blocklauncher-only-functions-1)
+### [BlockLauncher-only functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#blocklauncher-only-functions-1)
 
-###[Object-Orientated Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#object-orientated-functions-1)
-####[ModPE] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#modpe-1)
+### [Object-Orientated Functions] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#object-orientated-functions-1)
+#### [ModPE] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#modpe-1)
 
-####[Level] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#level-1)
+#### [Level] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#level-1)
 
-####[Player] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#player-1)
+#### [Player] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#player-1)
 
-####[Entity] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#entity-1)
+#### [Entity] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#entity-1)
 
-####[Block] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#block-1)
+#### [Block] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#block-1)
 
-####[Renderer] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#renderer-1)
+#### [Renderer] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#renderer-1)
 
 ## In a commit previously, entities are no longer passed in objects of NativeEntity but in entity ids.
 | Function | If it is on this Wiki | Parameters (String = text, int = integer, float & double = decimal number, NativeEntity = local specified entity, boolean = true/false, null = no parameters)| Returns |
@@ -179,10 +179,10 @@
 
 
 
-#**Hook Functions**
-#####These functions are used to execute other functions when certain actions are performed
+# **Hook Functions**
+##### These functions are used to execute other functions when certain actions are performed
 
-###useItem
+### useItem
 ```
 function useItem(x,y,z,itemId,blockId,side,itemDamage,blockDamage);
 ```
@@ -205,7 +205,7 @@ function useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage) {
 }
 ```
 
-###attackHook
+### attackHook
 ```
 function attackHook(attacker,victim);
 ```
@@ -224,7 +224,7 @@ function attackHook(attacker, victim) {
 }
 ```
 
-###modTick
+### modTick
 ```
 function modTick();
 ```
@@ -240,7 +240,7 @@ function modTick() {
 }
 ```
 
-###procCmd
+### procCmd
 ```
 function procCmd(cmd);
 ```
@@ -256,7 +256,7 @@ function procCmd(cmd) {
 }
 ```
 
-###newLevel and leaveGame
+### newLevel and leaveGame
 * preventDefault() in these two hooks is useless
 ```
 function newLevel();
@@ -284,7 +284,7 @@ function leaveGame() {
 }
 ```
 
-###entityAdded and entityRemoved
+### entityAdded and entityRemoved
 ```
 function entityAddedHook(entity);
 ```
@@ -314,7 +314,7 @@ function entityRemovedHook(entity) {
 }
 ```
 
-###deathHook
+### deathHook
 ```
 function deathHook(murderer, victim);
 ```
@@ -330,7 +330,7 @@ function deathHook(murderer, victim) {
 }
 ```
 
-###levelEvent and blockEvent
+### levelEvent and blockEvent
 ```
 function levelEventHook(entity,eventType,x,y,z,data):
 ```
@@ -349,16 +349,16 @@ function blockEventHook(x,y,z,eventType,data);
 ***
 ###### Note: if you are adding a BlockLauncher-specific method, please add it to one of the namespaces (Entity, Level, ModPE, Player) instead of the top-level namespace.
 
-#**Text Functions**
-#####These functions are used to display text
-###print
+# **Text Functions**
+##### These functions are used to display text
+### print
 ```
 function print("text");
 ```
 * This displays the specified text as a pop-up toast message
 * The parameter `text` accepts a string
 
-###clientMessage
+### clientMessage
 ```
 function clientMessage("text");
 ```
@@ -367,9 +367,9 @@ function clientMessage("text");
 
 ***
 
-#**GET Functions**
-#####These functions are used to get specified information, and do not make on screen changes
-###getPlayerX, getPlayerY, getPlayerZ
+# **GET Functions**
+##### These functions are used to get specified information, and do not make on screen changes
+### getPlayerX, getPlayerY, getPlayerZ
 ```
 function getPlayerX();
 function getPlayerY();
@@ -378,14 +378,14 @@ function getPlayerZ();
 * This gets the player's current X, Y and Z coordinate
 * Accepts no parameters
 
-###getPlayerEnt
+### getPlayerEnt
 ```
 function getPlayerEnt();
 ```
 * This gets the player's native entity ID
 * Accepts no parameters
 
-###getYaw and getPitch
+### getYaw and getPitch
 * These functions get values from the player's head rotation in degrees
 
 ```
@@ -404,7 +404,7 @@ function getPitch(ent);
 * The parameter `ent` accepts a native entity
 * If no parameter is specified, this will default to the player
 
-###getGamemode
+### getGamemode
 ```
 function getGamemode(gamemode);
 ```
@@ -412,14 +412,14 @@ function getGamemode(gamemode);
 * The parameter "gamemode" accepts a number
 * Returns a string
 
-###getCarriedItem
+### getCarriedItem
 ```
 function getCarriedItem();
 ```
 * This gets the Data Value of the item or block the player is currently holding
 * Accepts no parameters
 
-###getTile
+### getTile
 ```
 function getTile(x,y,z);
 ```
@@ -428,9 +428,9 @@ function getTile(x,y,z);
 
 ***
 
-#**SET Functions**
-#####These functions are used to set information and values
-###setPosition
+# **SET Functions**
+##### These functions are used to set information and values
+### setPosition
 ```
 function setPosition(ent,x,y,z);
 ```
@@ -439,7 +439,7 @@ function setPosition(ent,x,y,z);
 * The parameters `x, y, z` accept a number
 * If attackHook is not used, getPlayerEnt() can be used as the ent parameter
 
-###setPositionRelative
+### setPositionRelative
 ```
 function setPositionRelative(ent,x,y,z);
 ```
@@ -448,7 +448,7 @@ function setPositionRelative(ent,x,y,z);
 * The parameters `x, y, z` accept a number
 * If attackHook is not used, getPlayerEnt() should be used as the ent parameter
 
-###setRot
+### setRot
 ```
 function setRot(ent,yaw,pitch);
 ```
@@ -457,7 +457,7 @@ function setRot(ent,yaw,pitch);
 * The parameters `yaw, pitch` accept a number
 * If attackHook is not used, getPlayerEnt() should be used as the ent parameter
 
-###setVelX, setVelY, setVelZ
+### setVelX, setVelY, setVelZ
 ```
 function setVelX(ent,velocity);
 function setVelY(ent,velocity);
@@ -468,20 +468,20 @@ function setVelZ(ent,velocity);
 * The parameter `velocity` accepts a number
 * If attackHook is not used, getPlayerEnt() should be used as the ent parameter
 
-###setGamemode
+### setGamemode
 ```
 function setGamemode(gamemode)
 ```
 *  Changes the player gamemode
 
-###setTile
+### setTile
 ```
 function setTile(x,y,z,blockID,damageValue);
 ```
 * This sets the specified Block ID at the specified X, Y, and Z coordinates
 * The parameters `x, y, z, blockID, damageValue` accept a number
 
-###setPlayerHealth
+### setPlayerHealth
 ```
 function setPlayerHealth(halfHearts);
 ```
@@ -490,9 +490,9 @@ function setPlayerHealth(halfHearts);
 
 ***
 
-#**Spawn Functions**
-#####These are functions used to spawn entities
-###spawnCow, spawnChicken, and spawnPigZombie
+# **Spawn Functions**
+##### These are functions used to spawn entities
+### spawnCow, spawnChicken, and spawnPigZombie
 ```
 function spawnCow(x,y,z,"image");
 function spawnChicken(x,y,z,"image");
@@ -515,9 +515,9 @@ function spawnPigZombie(x,y,z,heldItemID,"image");
 
 ***
 
-#**Miscellaneous Functions**
-#####These are functions that don't fit in other categories, and are more random than other functions
-###explode
+# **Miscellaneous Functions**
+##### These are functions that don't fit in other categories, and are more random than other functions
+### explode
 ```
 function explode(x,y,z,radius);
 ```
@@ -525,21 +525,21 @@ function explode(x,y,z,radius);
 * The size of the explosion is based upon the specified raduis
 * The parameters `x, y, z, radius` accept a number
 
-###rideAnimal
+### rideAnimal
 ```
 function rideAnimal(player,target);
 ```
 * This makes the player ride the target mob
 * The parameters `player, target` accept a native entity
 
-###addItemInventory
+### addItemInventory
 ```
 function addItemInventory(ID,amount,damageValue);
 ```
 * This adds the specified amount of the specified item/block to the player's inventory
 * The parameters `ID, amount, damageValue` accept a number
 
-###preventDefault
+### preventDefault
 ```
 function preventDefault();
 ```
@@ -548,9 +548,9 @@ function preventDefault();
 
 ***
 
-#**BlockLauncher-only Functions**
-#####These functions are only available on BlockLauncher, and can be identified by the `bl_` before the function name
-###bl_spawnMob
+# **BlockLauncher-only Functions**
+##### These functions are only available on BlockLauncher, and can be identified by the `bl_` before the function name
+### bl_spawnMob
 ```
 function bl_spawnMob(x,y,z,mobID,"image");
 ```
@@ -560,7 +560,7 @@ function bl_spawnMob(x,y,z,mobID,"image");
 * The parameters `x, y, z, mobID` accept a number
 * The parameter `image` accepts a string
 
-###bl_setMobSkin
+### bl_setMobSkin
 ```
 function setMobSkin(mob,"image");
 ```
@@ -572,23 +572,23 @@ function setMobSkin(mob,"image");
 
 ***
 
-#Object-Orientated Functions
-##ModPE
-###leaveGame
+# Object-Orientated Functions
+## ModPE
+### leaveGame
 ```
 function ModPE.leaveGame()
 ```
 * Quits to the title screen. (warning: your script will cease to execute one tick later)
 * Accepts no parameters
 
-###overrideTexture
+### overrideTexture
 ```
 function ModPE.overrideTexture("folder/targetTexture.png","http://example.org/potato.png");
 ```
 * This overrides the specified target texture, and replaces it with the desired texture
 * Not implemented in BlockLauncher as of version 1.4.5
 
-###readData
+### readData
 ```
 function ModPE.readData(key);
 ```
@@ -596,21 +596,21 @@ function ModPE.readData(key);
 * This was bl_readData before BlockLauncher 1.4.5
 * The parameter `key` accepts a string
 
-###removeData
+### removeData
 ```
 function ModPE.removeData(key)
 ```
 * Removes data stored with ModPE.saveData
 * The parameter `key` accepts a string
 
-###resetImages
+### resetImages
 ```
 function ModPE.resetImages();
 ```
 * Resets all textures and images to their defaults
 * Accepts no parameters
 
-###saveData
+### saveData
 ```
 function ModPE.saveData(key,value);
 ```
@@ -619,14 +619,14 @@ function ModPE.saveData(key,value);
 * The parameters `key, value` accept a string
 * This was bl_saveData before BlockLauncher 1.4.5
 
-###setItem
+### setItem
 ```
 function ModPE.setItem(id,"texture",dataColourAmount,"name");
 ```
 * This is used to create new, custom textured items, with custom names
 * The texture's parameter use MCPE texture names, and is used to create the texture of the new item, based upon the items_opaque.png file
 
-###setFoodItem
+### setFoodItem
 ```
 function ModPE.setFoodItem(ID,imageX,imageY,halfHeartsHealed,"name");
 ```
@@ -635,7 +635,7 @@ function ModPE.setFoodItem(ID,imageX,imageY,halfHeartsHealed,"name");
 * The parameter `name` accepts a string
 * Only works on BlockLauncher 1.4.5 and later
 
-###addCraftRecipe
+### addCraftRecipe
 ```
 function Item.addCraftRecipe(id, count, damage, [inputid, inputcount, inputdamage, ...])
 ```
@@ -649,7 +649,7 @@ example:
 Item.addCraftRecipe(256, 1, 0, [1, 1]); //gives iron shovel from stone ;)
 ```
 
-###addShapedRecipe
+### addShapedRecipe
 ```
 function Item.addShapedRecipe(id, count, damage, [topSquare, middleSquare, bottomSquare], [key, itemId, itemDamage,...])
 ```
@@ -668,7 +668,7 @@ Item.addShapedRecipe(256, 1, 0, [
 ["s", 1, 0, "t", 280, 0]); //gives iron shovel from stone ;)
 ```
 
-###addFurnaceRecipe
+### addFurnaceRecipe
 ```
 function Item.addFurnaceRecipe(outputid,outputdamage,inputid);
 ```
@@ -682,7 +682,7 @@ example:
 Item.addFurnaceRecipe(276,0,269); //gives a diamond sword from a wooden shovel :P
 ```
 
-###setItemCategory
+### setItemCategory
 ```
 function Item.setItemCategory(itemid,itemcategory);
 ```
@@ -696,7 +696,7 @@ example:
 Item.setItemCategory(itemid,ItemCategory.FOOD); //sets item with id 256 to show in the FOOD category of the crafting table
 ```
 
-###setGuiBlocks, setItems, setTerrain
+### setGuiBlocks, setItems, setTerrain
 ```
 function ModPE.setGuiBlocks("http://example.org/potato.png");
 function ModPE.setItems("http://example.org/potato.png");
@@ -707,14 +707,14 @@ function ModPE.setTerrain("http://example.org/potato.png")
 * Not implemented in BlockLauncher as of version 1.4.5
 * Only Blocklauncher pro users can use these functions.
 
-###joinServer
+### joinServer
 ```
 function ModPE.joinServer("server ip","server port");
 ```
 * This lets you join a server at any time.
 * Type in the Port and IP and make it push and you will be put on the specified server.
 
-###setGameSpeed
+### setGameSpeed
 ```
 function ModPE.setGameSpeed(ticks);
 ```
@@ -723,34 +723,34 @@ function ModPE.setGameSpeed(ticks);
 * Using this will reduce the time modTick() takes to push a function.
 * This will speed up everything in the game when ticks are more than 20.
 
-###takeScreenshot
+### takeScreenshot
 ```
 function ModPE.takeScreenshot("fileName");
 ```
 * Take a screenshot using BlockLauncher's screenshot feature.
 * The fileName parameter lets you change what you want the screenshot name to be.
 
-##Level
+## Level
 
-###getGamemode
+### getGamemode
 ```
 function Level.getGamemode(gamemode);
 ```
 * This is the same as [`function getGamemode`] 
 
-###explode
+### explode
 ```
 function Level.explode(x,y,z,radius);
 ```
 * This is the same as [`function explode`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#explode)
 
-###getTile
+### getTile
 ```
 function Level.getTile(x,y,z);
 ```
 * This is the same as [`function getTile`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#gettile)
 
-###Level.playSound
+### Level.playSound
 ```
 function Level.playSound(getPlayerX(),getPlayerY(),getPlayerZ(), sound, volume, pitch);
 ```
@@ -772,7 +772,7 @@ Level.playSound(getPlayerX(),getPlayerY(),getPlayerZ(),"random.explode",30,25); 
 
 ```
 
-###Level.playSoundEnt
+### Level.playSoundEnt
 
 ```
 function Level.playSoundEnt(ent, sound, volume, pitch);
@@ -783,21 +783,21 @@ function Level.playSoundEnt(ent, sound, volume, pitch);
 
 
 
-###getData
+### getData
 ```
 function Level.getData(x,y,z);
 ```
 * This gets the damage value of the block at the specified coordinates
 * The parameters `x, y, z` accept a number
 
-###getWorldDir
+### getWorldDir
 ```
 function Level.getWorldDir();
 ```
 * This returns the name of the folder which stores the world files
 * This was named bl_getWorldDir before BlockLauncher 1.4.5
 
-###getWorldName
+### getWorldName
 ```
 function Level.getWorldName();
 ```
@@ -805,26 +805,26 @@ function Level.getWorldName();
 * Accepts no parameters
 * This was named bl_getWorldName before BlockLauncher 1.4.5
 
-###setChestSlot
+### setChestSlot
 ```
 function Level.setChestSlot(x,y,z,slot,ID,damage,amount);
 ```
 * All the parameters are integers.
 
-###setTile
+### setTile
 ```
 function Level.setTile(x,y,z,blockID);
 ```
 * This is the same as [`function setTile`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#settile)
 
-###spawnChicken and spawnCow
+### spawnChicken and spawnCow
 ```
 function Level.spawnChicken(x,y,z,"image");
 function Level.spawnCow(x,y,z,"image");
 ```
 * This is the same as [`function spawnChicken` and `function spawnCow`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#spawncow-spawnchicken-and-spawnpigzombie)
 
-###destroyBlock
+### destroyBlock
 ```
 function destroyBlock(x,y,z,shouldDropItem);
 ```
@@ -832,26 +832,26 @@ function destroyBlock(x,y,z,shouldDropItem);
 * The first 3 parameters are integers.
 * shouldDropItem is boolean (true/false)
 
-##Player
-###addItemInventory
+## Player
+### addItemInventory
 ```
 function Player.addItemInventory(ID,amount,damage);
 ```
 * This is the same as [`function addItemInventory`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#additeminventory)
 
-###getCarriedItem
+### getCarriedItem
 ```
 function Player.getCarriedItem();
 ```
 * This is the same as [`function getCarriedItem`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#getcarrieditem)
 
-###getEntity
+### getEntity
 ```
 function Player.getEntity();
 ```
 * This is the same as [`function getPlayerEnt`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#getplayerent)
 
-###getX, getY, and getZ
+### getX, getY, and getZ
 ```
 function Player.getX();
 function Player.getY();
@@ -859,29 +859,29 @@ function Player.getZ();
 ```
 * These are the same as [`function getPlayerX`, `function getPlayerY`, and `function getPlayerZ`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#getplayerx-getplayery-getplayerz)
 
-###addItemCreativeInv
+### addItemCreativeInv
 ```
 function Player.addItemCreativeInv(id,amount,damage);
 ```
 * This is the exact same as Player.addItemInventory, except it adds items to the creative inventory. 
 * Does not work with custom items and custom blocks.
 
-###setCanFly
+### setCanFly
 ```
 Player.setCanFly(1/0);
 ```
 * Set Player to able to flying or not
 * 1 To Able , 0 to Disable
 
-##Entity
+## Entity
 
-###Entity.setNameTag
+### Entity.setNameTag
 ```
 function Entity.setNameTag(ent);
 ```
 * Set Name Tag in Entites/Mobs Head
 
-###getAnimalAge
+### getAnimalAge
 ```
 function Entity.getAnimalAge(ent);
 ```
@@ -889,28 +889,28 @@ function Entity.getAnimalAge(ent);
 * Ranges from -24000 to 0, where -24000 is a 'baby' mob, and 0 is an 'adult' mob
 * Must be used with [attackHook] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#attackhook), as the player's age is always 0
 
-###setAnimalAge
+### setAnimalAge
 ```
 function Entity.setAnimalAge(ent,age);
 ```
 * This sets the specified animal's age
 * Does not work with hostile mobs, or the player
 
-###getEntityTypeId
+### getEntityTypeId
 ```
 function Entity.getEntityTypeId(ent);
 ```
 * This returns the specified mob's entity ID
 * Must be used with [attackHook] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#attackhook)
 
-###getPitch and getYaw
+### getPitch and getYaw
 ```
 function Entity.getPitch(ent);
 function Entity.getYaw(ent);
 ```
 * This is the same as [`function getPitch` and `function getYaw`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#getyaw-and-getpitch) respectively
 
-###getX, getY, and getZ
+### getX, getY, and getZ
 ```
 function Entity.getX(ent);
 function Entity.getY(ent);
@@ -919,7 +919,7 @@ function Entity.getZ(ent);
 * These functions return the X, Y, and Z coordinates of the specified entity
 * Must be used with [attackHook] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#attackhook)
 
-###remove
+### remove
 ```
 function Entity.remove(ent);
 ```
@@ -929,13 +929,13 @@ function Entity.remove(ent);
 * The parameter `ent` accepts a native entity
 * This was bl_removeEntity before BlockLauncher 1.4.5
 
-###rideAnimal
+### rideAnimal
 ```
 function Entity.rideAnimal(player,target);
 ```
 * This is the same as [`function rideAnimal`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#rideanimal)
 
-###setCarriedItem
+### setCarriedItem
 ```
 function Entity.setCarriedItem(ent,ID,int,DamageValue);
 ```
@@ -943,20 +943,20 @@ function Entity.setCarriedItem(ent,ID,int,DamageValue);
 * Must be used with [attackHook] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#attackhook), unless the the specified ent is the player
 * Parameter 3, `int`, is unknown
 
-###setPosition and setPositionRelative
+### setPosition and setPositionRelative
 ```
 function Entity.setPosition(ent,x,y,z);
 function Entity.setPositionRelative(ent,x,y,z);
 ```
 * These are the same as [`function setPosition`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#setposition-2) and [`function setPositionRelative`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#setpositionrelative-2) respectively
 
-###setRot
+### setRot
 ```
 function Entity.setRot(ent,yaw,pitch);
 ```
 * This is the same as [`function setRot`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#setrot)
 
-###setVelX, setVelY, and setVelZ
+### setVelX, setVelY, and setVelZ
 ```
 function Entity.setVelX(ent,vel);
 function Entity.setVelY(ent,vel);
@@ -964,7 +964,7 @@ function Entity.setVelZ(ent,vel);
 ```
 * These are the same as [`function setVelX`, `function setVelY` and `function setVelZ`] (https://github.com/Connor4898/ModPE-Scripts/wiki/ModPE-Scripts-Functions-List#setvelx-setvely-setvelz) respectively
 
-###spawnMob
+### spawnMob
 ```
 function Entity.spawnMob(x,y,z,mobID,"image");
 ```
@@ -1033,7 +1033,7 @@ function Entity.removeAllEffects(entity);
 ```
 * Removes all potion effects from a mob.
 
-##Block
+## Block
 ### defineBlock
 ```
 function Block.defineBlock(id,"name","texture",materialSourceId,opaque,rendertype);
@@ -1112,14 +1112,14 @@ function Block.setRenderLayer(id,renderLayer);
 * Render layer 2 is translucent.
 * Render layer 0 is opaque.
 
-##Renderer
-###get
+## Renderer
+### get
 ```
 function Renderer.get(id)
 ```
 Returns the renderer object with the given render type.
 
-###createHumanoidRenderer
+### createHumanoidRenderer
 ```
 function Renderer.createHumanoidRenderer()
 ```
@@ -1127,13 +1127,13 @@ Creates a new render type with a human model.
 
 ### Methods and propertes on renderer objects
 
-###renderType
+### renderType
 ```
 renderer.renderType
 ```
 A read-only variable holding the render type ID for this renderer.
 
-###model
+### model
 ```
 renderer.model
 ```
@@ -1141,7 +1141,7 @@ A read-only variable holding the model object for this renderer.
 
 ### Methods and properties on model objects
 
-###getPart
+### getPart
 ```
 model.getPart("partName")
 ```

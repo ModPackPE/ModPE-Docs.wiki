@@ -2,7 +2,7 @@
 
 ***
 
-###joinServer
+### joinServer
 ```
 function ModPE.joinServer(serverAddress, port);
 ```
@@ -10,13 +10,13 @@ function ModPE.joinServer(serverAddress, port);
 * (Integer) `port`: The desired port of the server
 * Deprecated (shows toast "Nag: update to Server.joinServer"), use Server.joinServer instead
 
-###langEdit
+### langEdit
 ```
 function ModPE.langEdit(key, value);
 ```
 * No information available
 
-###leaveGame
+### leaveGame
 ```
 function ModPE.leaveGame();
 ```
@@ -24,7 +24,7 @@ function ModPE.leaveGame();
 * Will stop executing scripts one tick after this function has been called
 * Accepts no parameters
 
-###log
+### log
 ```
 function ModPE.log(str);
 ```
@@ -32,14 +32,14 @@ function ModPE.log(str);
 * Writes the desired text into the android log, named as "MCPELauncherLog"
 * This log can be read by apps, such as [CatLog] (https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CDEQFjAA&url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.nolanlawson.logcat&ei=oC2EU6e-A8a0PPmXgZgL&usg=AFQjCNGZ3_dD8mrfwZ5XAJr3j5FRyrbsew&sig2=TOM4NBjsUjCK2Tt6giMBmA)
 
-###overrideTexture
+### overrideTexture
 ```
 function ModPE.overrideTexture(url, textureName);
 ```
 * (String) `textureName`: The name of the texture to override.
 * (String) `url`: The URL of an image.
 
-###readData
+### readData
 ```
 function ModPE.readData(name);
 ```
@@ -47,7 +47,7 @@ function ModPE.readData(name);
 * This returns the value saved via `ModPE.saveData`
 * This only reads data that is saved by a script of the same name
 
-###removeData
+### removeData
 ```
 function ModPE.removeData(name);
 ```
@@ -55,14 +55,14 @@ function ModPE.removeData(name);
 * This deletes the value saved via `ModPE.saveData`
 * This only erases data that is saved by a script of the same name
 
-###resetImages
+### resetImages
 ```
 function ModPE.resetImages();
 ```
 * Resets all textures to the default one, found in the current texture pack
 * Accepts no parameters
 
-###saveData
+### saveData
 ```
 function ModPE.saveData(name, value);
 ```
@@ -71,19 +71,19 @@ function ModPE.saveData(name, value);
 * This can save any string
 * Will keep data saved even if leaving a world or quitting BlockLauncher
 
-###selectLevel
+### selectLevel
 ```
 function ModPE.selectLevel(levelDir, levelName, levelSeed, gamemode);
 ```
 * No information available
 
-###setCamera
+### setCamera
 ```
 function ModPE.setCamera(entityId);
 ```
 * No information available
 
-###setFoodItem
+### setFoodItem
 ```
 function ModPE.setFoodItem(id, iconName, iconSubindex, halfHearts, name, maxStack);
 ```
@@ -97,7 +97,7 @@ function ModPE.setFoodItem(id, iconName, iconSubindex, halfHearts, name, maxStac
 * The `iconName` parameter is based on the names of MCPE's textures
 * The textures can be found in the `items_opaque.png` found in the MCPE assets
 
-###setGameSpeed
+### setGameSpeed
 ```
 function ModPE.setGameSpeed(ticksPerSecond);
 ```
@@ -106,7 +106,7 @@ function ModPE.setGameSpeed(ticksPerSecond);
 * This is 20 as default, and increasing this will speed up everything in-game
 * Using this function will reduce the time taken for modTick to execute code
 
-###setItem
+### setItem
 ```
 function ModPE.setItem(id, iconName, iconSubindex, name, maxStack);
 ```
@@ -119,19 +119,19 @@ function ModPE.setItem(id, iconName, iconSubindex, name, maxStack);
 * The `iconName` parameter is based on the names of MCPE's textures
 * The textures can be found in the `items_opaque.png` found in the MCPE assets
 
-###setItems
+### setItems
 ```
 function ModPE.setItems(url);
 ```
 * (String) `url`: Changes the texture of items using the image at the specified URL.
 
-###setTerrain
+### setTerrain
 ```
 function ModPE.setTerrain(url);
 ```
 * (String) `url`: Changes the texture of all terrain blocks with the image at the specified URL.
 
-###showTipMessage
+### showTipMessage
 ```
 function ModPE.showTipMessage(text);
 ```
@@ -139,7 +139,7 @@ function ModPE.showTipMessage(text);
 * This displays text above the hotbar
 * This text eventually fades, unless this is constantly executed
 
-###takeScreenshot
+### takeScreenshot
 ```
 function ModPE.takeScreenshot(fileName);
 ```

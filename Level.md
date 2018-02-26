@@ -2,61 +2,61 @@
 
 ***
 
-###destroyBlock
+### destroyBlock
 ```
 function Level.destroyBlock(x, y, z, shouldDrop);
 ```
 * Destroys a block as if a player destroyed it.
 
-###dropItem
+### dropItem
 ```
 function Level.dropItem(x, y, z, range, id, count, damage);
 ```
 * Drops an item onto the floor. You can set a range in which it randomly appears (0 for spawning at the exact coordinates)
 
-###explode
+### explode
 ```
 function Level.explode(x, y, z, radius);
 ```
 * Triggers a TNT explosion at the given coordinates. The standart radius is 5.
 
-###getAddress
+### getAddress
 ```
 function Level.getAddress();
 ```
 * ???
 
-###getBrightness
+### getBrightness
 ```
 function Level.getBrightness(x, y, z);
 ```
 * Returns the brightness in a certain area in the world.
 
-###getChestSlot
+### getChestSlot
 ```
 function Level.getChestSlot(x, y, z, slot);
 ```
 * Returns the ID of an item in a chest slot.
 
-###getChestSlotCount
+### getChestSlotCount
 ```
 function Level.getChestSlotCount(x, y, z, slot);
 ```
 * Returns the count of an item in a chest slot.
 
-###getChestSlotData
+### getChestSlotData
 ```
 function Level.getChestSlotData(x, y, z, slot);
 ```
 * Returns the damage of an item in a chest slot.
 
-###getData
+### getData
 ```
 function Level.getData(x, y, z);
 ```
 * Returns the damage of a block in the world.
 
-###getFurnaceSlot
+### getFurnaceSlot
 ```
 function Level.getFurnaceSlot(x, y, z, slot);
 ```
@@ -68,121 +68,121 @@ function Level.getFurnaceSlotCount(x, y, z, slot);
 ```
 * Returns the count of an item in a furnace.
 
-###getFurnaceSlotData
+### getFurnaceSlotData
 ```
 function Level.getFurnaceSlotData(x, y, z, slot);
 ```
 * Returns the damage of an item in a furnace.
 
-###getGameMode
+### getGameMode
 ```
 function Level.getGameMode();
 ```
 * Returns the gamemode for the level, 1 for creative, 0 for survival.
 
-###getSignText
+### getSignText
 ```
 function Level.getSignText(x, y, z, line);
 ```
 * Changes the Text of a sign
 
-###getTile
+### getTile
 ```
 function Level.getTile(x, y, z);
 ```
 * Returns the id of the block at the given coordinates.
 
-###getTime
+### getTime
 ```
 function Level.getTime();
 ```
 * Returns the current daytime as a number. 
 
-###getWorldDir
+### getWorldDir
 ```
 function Level.getWorldDir();
 ```
 * Returns the folder-path the current world is saved in. 
 
-###getWorldName
+### getWorldName
 ```
 function Level.getWorldName();
 ```
 * Returns the name of the current world as a string. 
 
-###playSound
+### playSound
 ```
 function Level.playSound(x, y, z, sound, volume, pitch);
 ```
 * Plays a sound from the game like an item breaking or an animal. 
 
-###playSoundEnt
+### playSoundEnt
 ```
 function Level.playSoundEnt(entity, sound, volume, pitch);
 ```
 * Plays a sound at the position of an entity and adjusts the volume as the player moves closer or further away from the entity. 
 
-###setChestSlot
+### setChestSlot
 ```
 function Level.setChestSlot(x, y, z, slot, id, damage, count);
 ```
 * Changes the content of a chest in the given slot. Remember to start counting at 0. 
 
-###setFurnaceSlot
+### setFurnaceSlot
 ```
 function Level.setFurnaceSlot(x, y, z, slot, id, damage, count);
 ```
 * It's like setChestSlot but with furnaces
 
-###setGameMode
+### setGameMode
 ```
 function Level.function(gamemode);
 ```
 * Changes the players gamemode (0 for survival and 1 for creative).
 
-###setNightMode
+### setNightMode
 ```
 function Level.setNightMode(isNight);
 ```
 * Sets the daytime to night (1 for night and 0 for day);
 
-###setSignText
+### setSignText
 ```
 function Level.setSignText(x, y, z, line, text);
 ```
 * Changes the text of a sign. please use the lines parameter instead of \\n.
 
-###setSpawn
+### setSpawn
 ```
 function Level.setSpawn(x, y, z);
 ```
 * Sets the respawn position of the player just like a bed.
 
-###setTile
+### setTile
 ```
 function Level.setTile(x, y, z, id, damage);
 ```
 * Places a block at the given coordinates with a specified id and data index
 
-###setTime
+### setTime
 ```
 function Level.setTime(time);
 ```
 * Sets the daytime. 
 
-###spawnChicken
+### spawnChicken
 ```
 function Level.spawnChicken(x, y, z, skin);
 ```
 * Spawns a chicken. The skin parameter is optional. 
 
-###spawnCow
+### spawnCow
 ```
 function Level.spawnCow(x, y, z, skin);
 ```
 * Spawns a cow. The skin parameter is optional. 
 
-###spawnMob
+### spawnMob
 ```
 function Level.spawnMob(x, y, z, typeId, skin);
 ```
