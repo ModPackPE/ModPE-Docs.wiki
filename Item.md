@@ -72,7 +72,16 @@ function Item.getName(id, damage, raw);
 ```
 function Item.setCategory(id, category, whatever);
 ```
-* No information available
+* Changes the category of the item in the Creative inventory
+* Accepted categories
+
+```
+ItemCategory.DECORATION;
+ItemCategory.FOOD;
+ItemCategory.INTERNAL;
+ItemCategory.MATERIAL;
+ItemCategory.TOOL;
+```
 
 ### setMaxDamage
 ```
