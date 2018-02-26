@@ -1,4 +1,4 @@
-###defineBlock
+### defineBlock
 ```
 function Block.defineBlock(blockId, name, textureName, materialSourceId, opaque, renderType);
 ```
@@ -14,37 +14,37 @@ Example of a texture matrix:
 - `opaque`: Not transparent?
 - `renderType`: Render type
 
-###setColor
+### setColor
 ```
 function Block.setColor(blockId, colors);
 ```
 - Set the tint of a block.
 
-###setDestroyTime
+### setDestroyTime
 ```
 function Block.setDestroyTime(blockId, amount);
 ```
 - Sets how long it takes to destroy that block. The lower the faster.
 
-###setExplosionResistance
+### setExplosionResistance
 ```
 function Block.setExplosionResistance(blockId, amount);
 ```
 - Sets the explosion resistance.
 
-###setLightLevel
+### setLightLevel
 ```
 function Block.setLightLevel(blockId, level);
 ```
 - Sets the how much light this block emits.
 
-###setRenderLayer
+### setRenderLayer
 ```
 function Block.setRenderLayer(blockId, renderLayer);
 ```
 - Sets the layer at which this block renders.
 
-###setShape
+### setShape
 ```
 function Block.setShape(blockId, v1, v2, v3, v4, v5, v6);
 ```

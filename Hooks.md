@@ -1,6 +1,6 @@
 ###### This is a detailed documentation of all the hooks available in ModPE
 ***
-###attackHook
+### attackHook
 ```
 function attackHook(attacker, victim) { }
 ```
@@ -8,26 +8,26 @@ function attackHook(attacker, victim) { }
 * (Entity) `attacker`: The entity who attacked.
 * (Entity) `victim`: The entity who got attacked.
 
-###blockEventHook
+### blockEventHook
 ```
 function blockEventHook(x, y, z, type, data) { }
 ```
 * No information available
 
-###chatHook
+### chatHook
 ```
 function chatHook(text) { }
 ```
 * Called when something has been said in chat
 * (String) `text`: The message
 
-###chatReceiveHook
+### chatReceiveHook
 ```
 function chatReceiveHook(str, sender) { }
 ```
 * No information available
 
-###deathHook
+### deathHook
 ```
 function deathHook(attacker, victim) { }
 ```
@@ -35,7 +35,7 @@ function deathHook(attacker, victim) { }
 * (Entity) `attacker`: The entity who killed.
 * (Entity) `victim`: The entity who died.
 
-###destroyBlock
+### destroyBlock
 ```
 function destroyBlock(x, y, z, side) { }
 ```
@@ -44,84 +44,84 @@ function destroyBlock(x, y, z, side) { }
 * (Integer) `side`: The side in which the block is destroyed.
 * __Note:__ When this function is called, the block is ABOUT to be destroyed. After this function is called, the block will be destroyed.
 
-###entityAddedHook
+### entityAddedHook
 ```
 function entityAddedHook(entity) { }
 ```
 * Called when an entity is added to the game.
 * (Entity) `entity`: The entity.
 
-###entityRemovedHook
+### entityRemovedHook
 ```
 function entityRemovedHook(entity) { }
 ```
 * Called when an entity is removed from the world.
 * (Entity) `entity`: The entity.
 
-###eatHook
+### eatHook
 ```
 function eatHook(foodpoints, saturationratio) { }
 ```
 
-###levelEventHook(player, eventType, x, y, z, data)
+### levelEventHook(player, eventType, x, y, z, data)
 ```
 function levelEventHook(player, eventType, x, y, z, data) { }
 ```
 * Called when a door gets opened or closed. (data: 0 = closing, 1 = opening, 2 = open)
 
-###leaveGame
+### leaveGame
 ```
 function leaveGame() { }
 ```
 * Called when the user exits a world.
 * Accepts no parameters
 
-###levelEventHook
+### levelEventHook
 ```
 function levelEventHook(player, eventType, x, y, z, data) { }
 ```
 * No information available
 
-###modTick
+### modTick
 ```
 function modTick() { }
 ```
 * Called every game tick. A game tick is 1/20 of a second. (Called 20 times in a second.)
 * Accepts no parameters
 
-###newLevel
+### newLevel
 ```
 function newLevel(hasLevel) { }
 ```
 * Called when the user starts loading a level.
 * `hasLevel`: ?
 
-###procCmd
+### procCmd
 ```
 function procCmd(cmd) { }
 ```
 * Called when a command is entered. (Chat text with "/" prefix.)
 * (String) `cmd`: The command, with arguments and "/" omitted.
 
-###selectLevelHook
+### selectLevelHook
 ```
 function selectLevelHook() { }
 ```
 * No information available
 
-###serverMessageReceiveHook
+### serverMessageReceiveHook
 ```
 function serverMessageReceiveHook(str) { }
 ```
 * No information available
 
-###startDestroyBlock
+### startDestroyBlock
 ```
 function startDestroyBlock(x, y, z, side) { }
 ```
 * No information available
 
-###useItem
+### useItem
 ```
 function useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage) { }
 ```

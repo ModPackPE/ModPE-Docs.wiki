@@ -1,6 +1,6 @@
 ###### This is a detailed documentation of the Main Namespace functions
 ***
-###addItemInventory
+### addItemInventory
 ```
 function addItemInventory(id, amount, damage);
 ```
@@ -9,7 +9,7 @@ function addItemInventory(id, amount, damage);
 * (Integer) `amount`: The amount of the item/block you want to add
 * (Integer) `damage`: The damage value of the item/block
 
-###bl_setMobSkin
+### bl_setMobSkin
 ```
 function setMobSkin(entity, image);
 ```
@@ -18,7 +18,7 @@ function setMobSkin(entity, image);
 * (Entity) `entity`: The desired entity that will have its skin changed
 * (String) `image`: The image that the entity will use as its skin
 
-###bl_spawnMob
+### bl_spawnMob
 ```
 function bl_spawnMob(x, y, z, typeId, image);
 ```
@@ -29,14 +29,14 @@ function bl_spawnMob(x, y, z, typeId, image);
 * (Integer) `typeId`: The entity ID of the entity you want to spawn
 * (String) `image`: The image that the entity will use as its skin
 
-###clientMessage
+### clientMessage
 ```
 function clientMessage(text);
 ```
 * This displays the specified text in the chat
 * (String) `text`: The text that should be displayed
 
-###explode
+### explode
 ```
 function explode(x, y, z, radius);
 ```
@@ -46,20 +46,20 @@ function explode(x, y, z, radius);
 * (Number) `x, y, z`: The coordinates of the centre of the explosion
 * (Number) `radius`: The radius of the explosion
 
-###getCarriedItem
+### getCarriedItem
 ```
 function getCarriedItem();
 ```
 * This returns the data value of the item/block the player is currently holding
 * Accepts no parameters
 
-###getLevel
+### getLevel
 ```
 function getLevel();
 ```
 * No information available
 
-###getPitch
+### getPitch
 ```
 function getPitch(entity);
 ```
@@ -68,42 +68,42 @@ function getPitch(entity);
 * If no parameter is specified, it will default to the player
 * (Entity) `entity`: The target entity that holds the pitch value
 
-###getPlayerEnt
+### getPlayerEnt
 ```
 function getPlayerEnt();
 ```
 * This returns the player's native entity ID
 * Accepts no parameters
 
-###getPlayerX
+### getPlayerX
 ```
 function getPlayerX();
 ```
 * This returns the player's current x coordinate
 * Accepts no parameters
 
-###getPlayerY
+### getPlayerY
 ```
 function getPlayerY();
 ```
 * This returns the player's current y coordinate
 * Accepts no parameters
 
-###getPlayerZ
+### getPlayerZ
 ```
 function getPlayerZ();
 ```
 * This returns the player's current z coordinate
 * Accepts no parameters
 
-###getTile
+### getTile
 ```
 function getTile(x, y, z);
 ```
 * This returns the data value of the block at the specified coordinates
 * (Integer) `x, y, z`: The desired coordinates to get the block ID
 
-###getYaw
+### getYaw
 ```
 function getYaw(entity);
 ```
@@ -112,21 +112,21 @@ function getYaw(entity);
 * If no parameter is specified, this will default to the player
 * (Entity) `entity`: The target entity that holds the yaw value
 
-###preventDefault
+### preventDefault
 ```
 function preventDefault();
 ```
 * This prevents the default response of the action from occuring
 * Accepts no parameters
 
-###print
+### print
 ```
 function print(text);
 ```
 * This displays the specified text as a pop-up toast message
 * (String) `text`: The text to show on the pop-up toast
 
-###rideAnimal
+### rideAnimal
 ```
 function rideAnimal(rider, target);
 ```
@@ -134,13 +134,13 @@ function rideAnimal(rider, target);
 * (Entity) `rider`: The entity that will ride the target
 * (Entity) `target`: The entity that will be ridden by the rider
 
-###setNightMode
+### setNightMode
 ```
 function setNightMode(isNight);
 ```
 * No information available
 
-###setPosition
+### setPosition
 ```
 function setPosition(entity, x, y, z);
 ```
@@ -149,7 +149,7 @@ function setPosition(entity, x, y, z);
 * (Entity) `entity`: The target entity that will be teleported
 * (Number) `x, y, z`: The desired coordinates of which the entity will be teleported to
 
-###setPositionRelative
+### setPositionRelative
 ```
 function setPositionRelative(entity, x, y, z);
 ```
@@ -158,7 +158,7 @@ function setPositionRelative(entity, x, y, z);
 * (Entity) `entity`: The target entity that will be teleported
 * (Number) `x, y, z`: The desired relative coordinates of which the entity will be teleported to
 
-###setRot
+### setRot
 ```
 function setRot(entity, yaw, pitch);
 ```
@@ -167,7 +167,7 @@ function setRot(entity, yaw, pitch);
 * (Entity) `entity`: The target entity that will have its head rotation modified
 * (Number) `yaw, pitch`: The desired yaw and pitch of the entity
 
-###setTile
+### setTile
 ```
 function setTile(x, y, z, blockId, damage);
 ```
@@ -176,7 +176,7 @@ function setTile(x, y, z, blockId, damage);
 * (Integer) `blockId`: The desired ID of the block it will be changed to
 * (Integer) `damage`: The desired damage value of the new block
 
-###setVelX
+### setVelX
 ```
 function setVelX(entity, velocity);
 ```
@@ -184,7 +184,7 @@ function setVelX(entity, velocity);
 * (Entity) `entity`: The desired entity to have its velocity modified
 * (Number) `velocity`: The desired strength of the entity's velocity
 
-###setVelY
+### setVelY
 ```
 function setVelY(entity, velocity);
 ```
@@ -192,7 +192,7 @@ function setVelY(entity, velocity);
 * (Entity) `entity`: The desired entity to have its velocity modified
 * (Number) `velocity`: The desired strength of the entity's velocity
 
-###setVelZ
+### setVelZ
 ```
 function setVelZ(entity, velocity);
 ```
@@ -200,7 +200,7 @@ function setVelZ(entity, velocity);
 * (Entity) `entity`: The desired entity to have its velocity modified
 * (Number) `velocity`: The desired strength of the entity's velocity
 
-###spawnCow
+### spawnCow
 ```
 function spawnCow(x, y, z, image);
 ```
@@ -210,7 +210,7 @@ function spawnCow(x, y, z, image);
 * (Number) `x, y, z`: The desired coordinates of where the cow will be spawned
 * (String) `image`: The skin that the cow will use
 
-###spawnChicken
+### spawnChicken
 ```
 function spawnChicken(x, y, z, image);
 ```
@@ -220,7 +220,7 @@ function spawnChicken(x, y, z, image);
 * (Number) `x, y, z`: The desired coordinates of where the chicken will be spawned
 * (String) `image`: The skin that the chicken will use
 
-###spawnPigZombie
+### spawnPigZombie
 ```
 function spawnPigZombie(x, y, z, heldItemId, image);
 ```

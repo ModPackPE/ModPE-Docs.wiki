@@ -2,199 +2,199 @@
 
 ***
 
-###getAll
+### getAll
 ```
 function Entity.getAll();
 ```
 * No information available
 
-###getAnimalAge
+### getAnimalAge
 ```
 function Entity.getAnimalAge(entity);
 ```
 * No information available
 
-###getEntityTypeId
+### getEntityTypeId
 ```
 function Entity.getEntityTypeId(entity);
 ```
 * No information available
 
-###getHealth
+### getHealth
 ```
 function Entity.getHealth(entity);
 ```
 * No information available
 
-###getMobSkin
+### getMobSkin
 ```
 function Entity.getMobSkin(entity);
 ```
 * No information available
 
-###getNameTag
+### getNameTag
 ```
 function Entity.getNameTag(entity);
 ```
 * No information available
 
-###getPitch
+### getPitch
 ```
 function Entity.getPitch(entity);
 ```
 * No information available
 
-###getRenderType
+### getRenderType
 ```
 function Entity.getRenderType(entity);
 ```
 * No information available
 
-###getRider
+### getRider
 ```
 function Entity.getRider(entity);
 ```
 * No information available
 
-###getVelX
+### getVelX
 ```
 function Entity.getVelX(entity);
 ```
 * No information available
 
-###getVelY
+### getVelY
 ```
 function Entity.getVelY(entity);
 ```
 * No information available
 
-###getVelZ
+### getVelZ
 ```
 function Entity.getVelZ(entity);
 ```
 * No information available
 
-###getX
+### getX
 ```
 function Entity.getX(entity);
 ```
 * No information available
 
-###getY
+### getY
 ```
 function Entity.getY(entity);
 ```
 * No information available
 
-###getYaw
+### getYaw
 ```
 function Entity.getYaw(entity);
 ```
 * No information available
 
-###getZ
+### getZ
 ```
 function Entity.getZ(entity);
 ```
 * No information available
 
-###remove
+### remove
 ```
 function Entity.remove(entity);
 ```
 * No information available
 
-###rideAnimal
+### rideAnimal
 ```
 function Entity.rideAnimal(rider, mount);
 ```
 * No information available
 
-###setAnimalAge
+### setAnimalAge
 ```
 function Entity.setAnimalAge(entity, age);
 ```
 * No information available
 
-###setCarriedItem
+### setCarriedItem
 ```
 function Entity.setCarriedItem(entity, id, count, damage);
 ```
 * No information available
 
-###setFireTicks
+### setFireTicks
 ```
 function Entity.setFireTicks(entity, howLong);
 ```
 * No information available
 
-###setHealth
+### setHealth
 ```
 function Entity.setHealth(entity, health);
 ```
 * No information available
 
-###setMobSkin
+### setMobSkin
 ```
 function Entity.setMobSkin(entity, skin);
 ```
 * No information available
 
-###setNameTag
+### setNameTag
 ```
 function Entity.setNameTag(entity, name);
 ```
 * No information available
 
-###setPosition
+### setPosition
 ```
 function Entity.setPosition(entity, x, y, z);
 ```
 * No information available
 
-###setPositionRelative
+### setPositionRelative
 ```
 function Entity.setPositionRelative(entity, x, y, z);
 ```
 * No information available
 
-###setRenderType
+### setRenderType
 ```
 function Entity.setRenderType(entity, renderType);
 ```
 * No information available
 
-###setRot
+### setRot
 ```
 function Entity.setRot(entity, yaw, pitch);
 ```
 * No information available
 
-###setSneaking
+### setSneaking
 ```
 function Entity.setSneaking(entity, isSneaking);
 ```
 * No information available
 
-###setVelX
+### setVelX
 ```
 function Entity.setVelX(entity, amount);
 ```
-* No information available
+* Change the X Velocity of an entity. Negative values for opposite direction. 
 
-###setVelY
+### setVelY
 ```
 function Entity.setVelY(entity, amount);
 ```
-* No information available
+* Changes the velocity of an entity around the y axis. Means: Make them jump or smash them onto the ground. 
 
-###setVelZ
+### setVelZ
 ```
 function Entity.setVelZ(entity, amount);
 ```
-* No information available
+* Change the Z Velocity of an entity. Negative values for opposite direction. 
 
-###spawnMob
+### spawnMob
 ```
 function Entity.spawnMob(x, y, z, typeId, skin);
 ```
@@ -202,7 +202,7 @@ function Entity.spawnMob(x, y, z, typeId, skin);
 
 ***
 
-###setExtraData
+### setExtraData
 ```
 function Entity.setExtraData(entity, key, value)
 ```
@@ -216,7 +216,7 @@ var cow = spawnMob(x, y, z, EntityType.COW);
 Entity.setExtraData(cow, "zhuowei.swagmod.swaglevel", "toomuchswag");
 ```
 
-###getExtraData
+### getExtraData
 ```
 function Entity.getExtraData(entity, key)
 ```

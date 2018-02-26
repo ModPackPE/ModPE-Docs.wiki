@@ -2,25 +2,25 @@
 
 ***
 
-###addItemCreativeInv
+### addItemCreativeInv
 ```
 function Player.addItemCreativeInv(id, count, damage);
 ```
 * No information available
 
-###addItemInventory
+### addItemInventory
 ```
 function Player.addItemInventory(id, count, damage);
 ```
 * No information available
 
-###clearInventorySlot
+### clearInventorySlot
 ```
 function Player.clearInventorySlot(slot);
 ```
 * Empties the given slot. 
 
-###getArmorSlot
+### getArmorSlot
 ```
 function Player.getArmorSlot(slot);
 ```
@@ -30,7 +30,7 @@ function Player.getArmorSlot(slot);
   - ArmorType.leggings
   - ArmorType.boots
 
-###getArmorSlotDamage
+### getArmorSlotDamage
 ```
 function Player.getArmorSlotDamage(slot);
 ```
@@ -41,91 +41,91 @@ function Player.getArmorSlotDamage(slot);
   - ArmorType.leggings
   - ArmorType.boots
 
-###getCarriedItem
+### getCarriedItem
 ```
 function Player.getCarriedItem();
 ```
 * Returns the id of the Item the player is holding in his hand. 
 
-###getCarriedItemCount
+### getCarriedItemCount
 ```
 function Player.getCarriedItemCount();
 ```
 * Returns the ammount of items the player is holding in his hand.
 
-###getCarriedItemData
+### getCarriedItemData
 ```
 function Player.getCarriedItemData();
 ```
 * Returns the damage of the item the player is currently holding. For example the damage of a tool or the content of a bucket. 
 
-###getEntity
+### getEntity
 ```
 function Player.getEntity();
 ```
 * Returns the entity id of the player. Can be used to target functions like Entity.setVelY() at the player. 
 
-###getInventorySlot
+### getInventorySlot
 ```
 function Player.getInventorySlot(slot);
 ```
 * Returns the id of the item in the given slot. (remember to start counting from 0)
 
-###getInventorySlotCount
+### getInventorySlotCount
 ```
 function Player.getInventorySlotCount(slot);
 ```
 * Returns the count of the items in the given slot. (remember to start counting from 0)
 
-###getInventorySlotData
+### getInventorySlotData
 ```
 function Player.getInventorySlotData(slot);
 ```
 * Returns the damage of the item in the given slot. For example the damage of a tool or the content of a bucket. (remember to start counting from 0)
 
-###getName
+### getName
 ```
 function Player.getName(playerName);
 ```
 * Returns the username of the player. 
 
-###getSelectedSlotId
+### getSelectedSlotId
 ```
 function Player.getSelectedSlotId();
 ```
 * Returns the id of the currently active slot. (The place the item the player is holding in his hand is)
 
-###getX
+### getX
 ```
 function Player.getX();
 ```
 * Returns the x coordinate of the player as a float. Use Math.floor(Player.getX()) if you want to set a block there. 
 
-###getY
+### getY
 ```
 function Player.getY();
 ```
 * Returns the y coordinate of the player as a float. Use Math.floor(Player.getY()) if you want to set a block there. 
 
-###getZ
+### getZ
 ```
 function Player.getZ();
 ```
 * Returns the z coordinate of the player as a float. Use Math.floor(Player.getZ()) if you want to set a block there. 
 
-###isPlayer
+### isPlayer
 ```
 function Player.isPlayer(entity);
 ```
 * No information available
 
-###setArmorSlot
+### setArmorSlot
 ```
 function Player.setArmorSlot(slot, id, damage);
 ```
 * No information available
 
-###setHealth
+### setHealth
 ```
 function Player.setHealth(health);
 ```
@@ -133,7 +133,7 @@ function Player.setHealth(health);
 
 ***
 
-###setInventorySlot
+### setInventorySlot
 ```
 function Player.setInventorySlot(slot, itemId, count, damage)
 ```
@@ -144,7 +144,7 @@ Example:
 Player.setInventorySlot(Player.getSelectedSlotId(), 256 /* iron shovel */, 1, 0);
 ```
 
-###enchant
+### enchant
 ```
 function Player.enchant(slot, enchantment, level)
 ```
@@ -187,7 +187,7 @@ List of enchantments:
 * Enchantment.LUCK_OF_THE_SEA
 * Enchantment.LURE
 
-###getEnchantments
+### getEnchantments
 ```
 function Player.getEnchantments(slot)
 ```
@@ -208,7 +208,7 @@ if (enchants == null) {
 }
 ```
 
-###getItemCustomName
+### getItemCustomName
 ```
 function Player.getItemCustomName(slot)
 ```
@@ -220,7 +220,7 @@ Example:
 clientMessage(Player.getItemCustomName(Player.getSelectedSlotId());
 ```
 
-###setItemCustomName
+### setItemCustomName
 ```
 function Player.setItemCustomName(slot, name)
 ```
