@@ -8,6 +8,20 @@ function attackHook(attacker, victim) { }
 * (Entity) `attacker`: The entity who attacked.
 * (Entity) `victim`: The entity who got attacked.
 
+
+### projectileHitBlockHook
+```
+function projectileHitBlockHook(projectile, blockX, blockY, blockZ, side) {  }
+```
+* Called when a projectile like an arrow or a snowball hits a block
+
+### projectileHitEntityHook
+```
+function projectileHitEntityHook(projectile, targetEntity)
+```
+* Called when a projectile like an arrow or a snowball hits a mob
+
+
 ### blockEventHook
 ```
 function blockEventHook(x, y, z, type, data) { }
@@ -62,6 +76,18 @@ function entityRemovedHook(entity) { }
 ```
 function eatHook(foodpoints, saturationratio) { }
 ```
+
+### playerAddExpHook(player, experienceAdded)
+```
+function playerAddExpHook(player, experienceAdded)
+```
+* Gets called when the player collects xp
+
+### playerAddExpHook(player, experienceAdded)
+```
+function playerExpLevelChangeHook(player, levelsAdded)
+```
+* Gets called when the players level changes
 
 ### levelEventHook(player, eventType, x, y, z, data)
 ```
