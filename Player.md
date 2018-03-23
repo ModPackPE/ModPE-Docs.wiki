@@ -6,13 +6,13 @@
 ```
 function Player.addItemCreativeInv(id, count, damage);
 ```
-* No information available
+* Adds the Item to creative inventory
 
 ### addItemInventory
 ```
 function Player.addItemInventory(id, count, damage);
 ```
-* No information available
+* Adds an item to the players inventory onto a free slot
 
 ### clearInventorySlot
 ```
@@ -117,19 +117,19 @@ function Player.getZ();
 ```
 function Player.isPlayer(entity);
 ```
-* No information available
+* Returns a boolean of whether the players camera is currently inside the players entity or inside something else
 
 ### setArmorSlot
 ```
 function Player.setArmorSlot(slot, id, damage);
 ```
-* No information available
+* Changes the armor the player is wearing in the given slot
+  * Accepted arguments for slot:
+    * ArmorType.boots;
+    * ArmorType.chestplate;
+    * ArmorType.helmet;
+    * ArmorType.leggings;
 
-### setHealth
-```
-function Player.setHealth(health);
-```
-* Changes the health of the player. 0 for death and 20 for full health. 
 
 ***
 
@@ -207,6 +207,18 @@ if (enchants == null) {
     }
 }
 ```
+### setHealth
+```
+Player.setHealth(health);
+```
+* Changes the players health
+* Set in half hearts
+* 20 for full and 0 for death
+* Accepts only integers
+* Also accepts higher values than 20
+
+
+
 
 ### getItemCustomName
 ```
@@ -235,12 +247,12 @@ Player.setItemCustomItem(Player.getSelectedSlotId(), "Ultimate Sword of Ultimate
 Player.addItemCreativeInv(id, count, damage);
 Player.addItemInventory(id, count, damage);
 Player.clearInventorySlot(slot);
+
 Player.getArmorSlot(slot);
 Player.getArmorSlotDamage(slot);
 Player.getCarriedItem();
 Player.getCarriedItemCount();
 Player.getCarriedItemData();
-Player.getEntity();
 Player.getInventorySlot(slot);
 Player.getInventorySlotCount(slot);
 Player.getInventorySlotData(slot);
@@ -251,5 +263,4 @@ Player.getY();
 Player.getZ();
 Player.isPlayer(entity);
 Player.setArmorSlot(slot, id, damage);
-Player.setHealth(health);
 ```

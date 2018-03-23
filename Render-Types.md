@@ -6,30 +6,100 @@
 
 For use with Entity.setRenderType.
 
-renderType | Effect
---- | ---
-0 |  (No idea)
-1 |  (No override)
-2 |  TNT block
-3 |  Player
-4 |  Dropped item |  crashes game
-5 |  ??
-6 |  Chicken
-7 |  Cow
-8 |  Pig
-9 |  Sheep
-10 |  ??
-11 |  Zombie
-12 |  Skeleton
-13 |  Spider
-14 |  Creeper (which glitches hard)
-15 |  Arrow
-16 |  Player (crashes due to lack of nametag)
-17 |  Egg
-18 |  Snowball
-19 |  Painting (crash)
-20 |  Falling block
-21 |  Minecart
+EntityRenderType.arrow;  
+EntityRenderType.bat;  
+EntityRenderType.blaze;  
+EntityRenderType.boat;  
+EntityRenderType.camera;  
+EntityRenderType.chicken;  
+EntityRenderType.cow;  
+EntityRenderType.creeper;  
+EntityRenderType.egg;  
+EntityRenderType.enderman;  
+EntityRenderType.expPotion;  
+EntityRenderType.experienceOrb;  
+EntityRenderType.fallingTile;  
+EntityRenderType.fireball;  
+EntityRenderType.fishHook;  
+EntityRenderType.ghast;  
+EntityRenderType.human;  
+EntityRenderType.ironGolem;  
+EntityRenderType.item;  
+EntityRenderType.lavaSlime;  
+EntityRenderType.lightningBolt;  
+EntityRenderType.map;  
+EntityRenderType.minecart;  
+EntityRenderType.mushroomCow;  
+EntityRenderType.ocelot;  
+EntityRenderType.painting;  
+EntityRenderType.pig;  
+EntityRenderType.player;  
+EntityRenderType.rabbit;  
+EntityRenderType.sheep;  
+EntityRenderType.silverfish;  
+EntityRenderType.skeleton;  
+EntityRenderType.slime;  
+EntityRenderType.smallFireball;  
+EntityRenderType.snowGolem;  
+EntityRenderType.snowball;  
+EntityRenderType.spider;  
+EntityRenderType.squid;  
+EntityRenderType.thrownPotion;  
+EntityRenderType.tnt;  
+EntityRenderType.unknownItem;  
+EntityRenderType.villager;  
+EntityRenderType.villagerZombie;  
+EntityRenderType.witch;  
+EntityRenderType.wolf;  
+EntityRenderType.zombie;  
+EntityRenderType.zombiePigman;  
+
+### Entity types
+
+EntityType.ARROW;  
+EntityType.BAT;  
+EntityType.BLAZE;  
+EntityType.BOAT;  
+EntityType.CAVE_SPIDER;  
+EntityType.CHICKEN;  
+EntityType.COW;  
+EntityType.CREEPER;  
+EntityType.EGG;  
+EntityType.ENDERMAN;  
+EntityType.EXPERIENCE_ORB;  
+EntityType.EXPERIENCE_POTION;  
+EntityType.FALLING_BLOCK;  
+EntityType.FIREBALL;  
+EntityType.FISHING_HOOK;  
+EntityType.GHAST;  
+EntityType.IRON_GOLEM;  
+EntityType.ITEM;  
+EntityType.LAVA_SLIME;  
+EntityType.LIGHTNING_BOLT;  
+EntityType.MINECART;  
+EntityType.MUSHROOM_COW;  
+EntityType.OCELOT;  
+EntityType.PAINTING;  
+EntityType.PIG;  
+EntityType.PIG_ZOMBIE;  
+EntityType.PLAYER;  
+EntityType.PRIMED_TNT;  
+EntityType.RABBIT;  
+EntityType.SHEEP;  
+EntityType.SILVERFISH;  
+EntityType.SKELETON;  
+EntityType.SLIME;  
+EntityType.SMALL_FIREBALL;  
+EntityType.SNOWBALL;  
+EntityType.SNOW_GOLEM;  
+EntityType.SPIDER;  
+EntityType.SQUID;  
+EntityType.THROWN_POTION;  
+EntityType.VILLAGER;  
+EntityType.WOLF;  
+EntityType.ZOMBIE;  
+EntityType.ZOMBIE_VILLAGER;  
+
 
 ### Block Render Types
 

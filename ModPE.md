@@ -146,6 +146,14 @@ function ModPE.takeScreenshot(fileName);
 * (String) `fileName`: The name of the saved screenshot
 * This takes a screenshot using BlockLauncher's screenshot feature
 
+
+### takeScreenshot
+```
+function ModPE.getLanguage();
+```
+* This returns the current language of the game
+
+
 ```
 ModPE.joinServer(serverAddress, port);
 ModPE.langEdit(key, value);
