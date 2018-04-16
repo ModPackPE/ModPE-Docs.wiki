@@ -1,18 +1,15 @@
-# Welcome to the ModPE Script Wiki
+# 欢迎来到 ModPE脚本 Wiki
 
-I adopted this formerly discontinued wiki by connor4898 to continue updating it and add new functions
-My Youtube channel: https://www.youtube.com/channel/UCBb-2-R55RxZYPXgk9fJ-pA
-Also check out my mod: https://github.com/paperbenni/ModPackPE
+原始Wiki由connor4898编写，分支版本来自paperbenni，此版本为中文翻译，仅供参考
 
-__ModPE__ changes the way Minecraft Pocket Edition works. It allows any person to easily create mods, without Android NDK, and even without a PC. On this wiki, you'll be able to find resources that can help you create ModPE Scripts.
+__ModPE__ 改变了Minecraft携带版，它让任何人都可以轻松的创造出模组，而不需要安卓NDK和电脑。在此wiki中，你将能找到一些有助于你编写ModPE脚本的资源。
 
-Currently, ModPE is only available for Minecraft PE version 0.7.2 on iOS, and ModPE is supported for every version of BlockLauncher since version 1.2.6.
+由于最新发布的方块启动器(BlockLauncher)仅支持到1.2.10版本，而Minecraft原版已经更新至1.2.13，难以通过BlockLauncher导出函数表验证，目前无法确定原始内容所对应的游戏版本，推特上已经联系 @paperbenni 但尚未回复。
 
-### Get ModPE
-* [ModPE for iOS](http://www.minecraftforum.net/topic/1919439-release-modpe-script-v05-alpha-new-update-with-installer/)
-* [ModPE for Android](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)
+### 获取 ModPE
+* [iOS平台的 ModPE](http://www.minecraftforum.net/topic/1919439-release-modpe-script-v05-alpha-new-update-with-installer/)
+* [安卓平台的 ModPE](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)
 
-### Contact and Support
-* Post a message on [BlockLauncher's thread on minecraft forums](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)
-* Join the IRC channel __#ModPEScripts__ on Freenode
-
+### 联系与支持
+* 在[Minecraft论坛的方块启动器帖子](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)中发帖回复
+* 加入Freenode上的聊天频道 __#ModPEScripts__ 
