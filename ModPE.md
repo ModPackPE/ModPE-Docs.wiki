@@ -147,7 +147,7 @@ function ModPE.takeScreenshot(fileName);
 * This takes a screenshot using BlockLauncher's screenshot feature
 
 
-### takeScreenshot
+### getLanguage
 ```
 function ModPE.getLanguage();
 ```
