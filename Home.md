@@ -1,6 +1,6 @@
 # Welcome to the ModPE Script Wiki
 
-I adopted this formerly discontinued wiki by connor4898 to continue updating it and add new functions My Youtube channel: <https://www.youtube.com/channel/UCBb-2-R55RxZYPXgk9fJ-pA>Also check out my mod: <https://github.com/paperbenni/ModPackPE>
+I adopted this formerly discontinued wiki by connor4898 to continue updating it and add new functions My Youtube channel: <https://www.youtube.com/channel/UCBb-2-R55RxZYPXgk9fJ-pA>  Also check out my mod: <https://github.com/paperbenni/ModPackPE>
 
 **ModPE** changes the way Minecraft Pocket Edition works. It allows any person to easily create mods, without Android NDK, and even without a PC. On this wiki, you'll be able to find resources that can help you create ModPE Scripts.
 
