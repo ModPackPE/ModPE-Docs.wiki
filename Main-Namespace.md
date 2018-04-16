@@ -214,7 +214,7 @@ function spawnCow(x, y, z, image);
 ```
 function spawnChicken(x, y, z, image);
 ```
-* This spawns a cow at the specified x, y, and z coordinates
+* This spawns a chicken at the specified x, y, and z coordinates
 * An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter image
 * Returns the entity spawned
 * (Number) `x, y, z`: The desired coordinates of where the chicken will be spawned
