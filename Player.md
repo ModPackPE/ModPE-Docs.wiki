@@ -51,7 +51,7 @@ function Player.getCarriedItem();
 ```
 function Player.getCarriedItemCount();
 ```
-* Returns the ammount of items the player is holding in his hand.
+* Returns the amount of items the player is holding in his hand.
 
 ### getCarriedItemData
 ```
@@ -209,7 +209,7 @@ if (enchants == null) {
 ```
 ### setHealth
 ```
-Player.setHealth(health);
+function Player.setHealth(health);
 ```
 * Changes the players health
 * Set in half hearts
